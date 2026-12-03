@@ -2,13 +2,17 @@
 
 # Imran Baghirov
 
-Director at F5 LLC. Building with AI agents. Baku, Azerbaijan.
+Director at [F5 LLC](https://f-5.az). Building with AI agents. Baku, Azerbaijan.
 
 ## About me
 
-Entrepreneur from Baku and Director at F5 LLC, in business since the age of 14. My background is advertising and exhibition production: LED screens, billboards and stands, with projects for ADRA, Baku Expo Center, ABB Bank and at the BakuTel exhibition.
+Entrepreneur from Baku and Director at F5 LLC, in business since the age of 14. My background is advertising and exhibition production at Azon Plus MMC: LED screens, billboards and stands, with projects for ADRA, Baku Expo Center, ABB Bank and at the BakuTel exhibition.
 
 Now I'm deep into IT: AI agents, automation, Telegram bots and web apps. I like turning ideas into things that actually work.
+
+## F5
+
+[f-5.az](https://f-5.az): a Baku engineering team doing software, hardware and aerial surveying with drones.
 
 ## 🏚️ Haunted House
 
@@ -43,7 +47,19 @@ Azerbaijani · Russian · English · Turkish
 
 ## 🔒
 
-Most of my work is private for now. A new idea is in the works.
+Most of my work is private for now. Here is what's behind the door:
+
+- 🧠 Personal AI agent system with long-term memory
+- 🛰️ Self-hosted AI infrastructure with my own model gateway
+- 🗣️ An AI chat character with a personality of its own, living in a Telegram community
+- 🛡️ Moderation and anti-spam bots for groups
+- 🔮 Fortune-telling and other fun Telegram bots
+- 🎲 Telegram mini games
+- 🎬 AI video production and comic-style series
+- 🏋️ Web apps for a fitness business
+- 👥 Community management: a Russian-speaking Baku community of about 1,500 members
+
+A new idea is in the works.
 
 ---
 
