@@ -14,6 +14,18 @@ A status board where every service is a resident of a house at night. Made for K
 
 AI agents · automation · web apps
 
+**AI**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-b8860b?style=for-the-badge&logo=claude&logoColor=white) ![Kiro](https://img.shields.io/badge/Kiro-b8860b?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-b8860b?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+**Code**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-b8860b?style=for-the-badge&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-b8860b?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-b8860b?style=for-the-badge&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-b8860b?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-b8860b?style=for-the-badge&logo=css&logoColor=white)
+
+**Tools**
+
+![Linux](https://img.shields.io/badge/Linux-b8860b?style=for-the-badge&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-b8860b?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-b8860b?style=for-the-badge&logo=github&logoColor=white)
+
 ## 🔒
 
 Most of my work is private for now. A new idea is in the works.
