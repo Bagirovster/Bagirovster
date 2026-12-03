@@ -46,6 +46,14 @@ A ten-minute claymation crime chronicle, made with AI. A short silent teaser:
 
 <img src="case-2611.gif" width="300" alt="Case No. 2611, AI claymation teaser">
 
+### 📣 Videos made to order
+
+Claymation videos for Telegram channels: your story, characters and voices. Order on Telegram: [@imogonzales](https://t.me/imogonzales)
+
+A sample, in Russian, all fictional (1:15). Click to watch:
+
+<a href="delo-7.mp4"><img src="delo-7-poster.jpg" width="300" alt="Watch the sample video: Case No. 7, the missing pakhlava"></a>
+
 ## Education
 
 - Jamshid Nakhchivanski Higher Military School
