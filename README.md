@@ -36,6 +36,16 @@ AI agents · automation · web apps
 
 ![Linux](https://img.shields.io/badge/Linux-b8860b?style=for-the-badge&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-b8860b?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-b8860b?style=for-the-badge&logo=github&logoColor=white)
 
+## 🎬 AI video and comic series
+
+Cartoon frames from my daily AI comic series:
+
+![Frames from the AI comic series](series.jpg)
+
+A ten-minute claymation crime chronicle, made with AI. A short silent teaser:
+
+<img src="case-2611.gif" width="300" alt="Case No. 2611, AI claymation teaser">
+
 ## Education
 
 - Jamshid Nakhchivanski Higher Military School
