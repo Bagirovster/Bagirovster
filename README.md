@@ -4,6 +4,12 @@
 
 Director at F5 LLC. Building with AI agents. Baku, Azerbaijan.
 
+## About me
+
+Entrepreneur from Baku and Director at F5 LLC, in business since the age of 14. My background is advertising and exhibition production: LED screens, billboards and stands, with projects for ADRA, Baku Expo Center, ABB Bank and at the BakuTel exhibition.
+
+Now I'm deep into IT: AI agents, automation, Telegram bots and web apps. I like turning ideas into things that actually work.
+
 ## 🏚️ Haunted House
 
 A status board where every service is a resident of a house at night. Made for Kiroween 2026.
@@ -26,10 +32,19 @@ AI agents · automation · web apps
 
 ![Linux](https://img.shields.io/badge/Linux-b8860b?style=for-the-badge&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-b8860b?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-b8860b?style=for-the-badge&logo=github&logoColor=white)
 
+## Education
+
+- Jamshid Nakhchivanski Higher Military School
+- Azerbaijan Finance and Economics College, UNEC
+
+## Languages
+
+Azerbaijani · Russian · English · Turkish
+
 ## 🔒
 
 Most of my work is private for now. A new idea is in the works.
 
 ---
 
-[X](https://x.com/ImranBagirov1) · [LinkedIn](https://www.linkedin.com/in/imran-baghirov-379958115/) · [Devpost](https://devpost.com/bagirovster)
+[X](https://x.com/ImranBagirov1) · [LinkedIn](https://www.linkedin.com/in/imran-baghirov-379958115/) · [Devpost](https://devpost.com/bagirovster) · [Telegram](https://t.me/imogonzales) · [Instagram](https://www.instagram.com/bagirovster/) · bagirovster@gmail.com
