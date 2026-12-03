@@ -52,7 +52,7 @@ Claymation videos for Telegram channels: your story, characters and voices. Orde
 
 A sample, in Russian, all fictional (1:15). Click to watch:
 
-<a href="delo-7.mp4"><img src="delo-7-poster.jpg" width="300" alt="Watch the sample video: Case No. 7, the missing pakhlava"></a>
+<a href="https://bagirovster.github.io/Bagirovster/video.html"><img src="delo-7-poster.jpg" width="300" alt="Watch the sample video: Case No. 7, the missing pakhlava"></a>
 
 ## Education
 
